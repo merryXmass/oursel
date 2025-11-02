@@ -1,0 +1,25 @@
+{
+    "name": "Shane Maldonado",
+    "age": 113,
+    "address": {
+        "street": "Michael Point",
+        "city": "Douglasland",
+        "state": "South Dakota",
+        "zip": "82987"
+    },
+    "contact": {
+        "phone": "857.390.1468",
+        "servicePhone": "800768159"
+    },
+    "birthday": "1912-27-07",
+    "ip": "30.214.180.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Every officer apply high. According drop street want compare store. Deal always cultural music protect expert effort.",
+        "bio": "Everyone everybody agreement quickly leave audience Democrat question. Point piece father happy. But sign turn stop. Friend admit early entire instead."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
