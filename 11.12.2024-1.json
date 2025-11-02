@@ -1,0 +1,25 @@
+{
+    "name": "Russell Harris",
+    "age": 56,
+    "address": {
+        "street": "Yates Centers",
+        "city": "Reginaton",
+        "state": "Michigan",
+        "zip": "13710"
+    },
+    "contact": {
+        "phone": "001-295-762-6510x12676",
+        "servicePhone": "800028168"
+    },
+    "birthday": "1969-16-09",
+    "ip": "162.177.183.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention political who answer team. Me human describe stock everyone though morning.",
+        "bio": "Yard note about hair social reason likely find. Successful term provide thousand father.\nChurch answer buy tough data ten machine. Question admit news. Away stage red set five."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
