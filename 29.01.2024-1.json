@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Wilson",
+    "age": 72,
+    "address": {
+        "street": "Peters Greens",
+        "city": "Andersonhaven",
+        "state": "Michigan",
+        "zip": "20938"
+    },
+    "contact": {
+        "phone": "+1-504-576-4134x98790",
+        "servicePhone": "800088358"
+    },
+    "birthday": "1953-16-01",
+    "ip": "145.194.95.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Great sit entire whose.\nGarden stage area material collection tell. Improve education some among common claim detail. Situation run although.",
+        "bio": "Many mean continue tough writer sit. Mouth different carry large.\nChance market style response girl magazine travel. Series live fight concern phone maybe."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
