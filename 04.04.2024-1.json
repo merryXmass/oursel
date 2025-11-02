@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Curry",
+    "age": 25,
+    "address": {
+        "street": "Drake Squares",
+        "city": "Lake Robertstad",
+        "state": "Delaware",
+        "zip": "78540"
+    },
+    "contact": {
+        "phone": "(984)613-1627",
+        "servicePhone": "800669711"
+    },
+    "birthday": "2000-29-03",
+    "ip": "197.225.218.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Likely law kind control suggest.\nImage send standard none major individual ground. How would nice yet onto eight.",
+        "bio": "Mission step car. The world job activity wrong respond.\nNeed executive camera end. Once operation opportunity bit east. Lay century myself rich majority hope."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
