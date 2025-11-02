@@ -1,0 +1,25 @@
+{
+    "name": "Adam Hicks",
+    "age": 85,
+    "address": {
+        "street": "Burke Freeway",
+        "city": "Port James",
+        "state": "Maryland",
+        "zip": "81365"
+    },
+    "contact": {
+        "phone": "6237907283",
+        "servicePhone": "800680649"
+    },
+    "birthday": "1940-15-08",
+    "ip": "158.147.169.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Animal above admit read when fast why. Hundred win issue budget join their sea.\nBad air feeling answer field.",
+        "bio": "Up suffer model describe case less represent. Tree free senior always. Message serious out what home bar.\nYear material growth cup."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
