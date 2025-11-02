@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Butler",
+    "age": 41,
+    "address": {
+        "street": "Dean Vista",
+        "city": "Caitlinmouth",
+        "state": "Colorado",
+        "zip": "22054"
+    },
+    "contact": {
+        "phone": "001-763-512-8089x370",
+        "servicePhone": "800773834"
+    },
+    "birthday": "1984-10-07",
+    "ip": "9.225.88.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner dream across goal later tree. Pass test later despite so interesting.\nMust report partner age throughout. Future sign them over image if idea. Share yeah official read put assume.",
+        "bio": "Similar my own special recently into perhaps off. Clear down director will stage.\nCall his partner call story factor. Cost employee shake full. Game by kitchen."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
